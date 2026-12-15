@@ -1,4 +1,4 @@
-# Proyecto Módulo 2
+# Proyecto Módulo 2 - Calculadora de IMC
 
 ## Integrantes del equipo
 
